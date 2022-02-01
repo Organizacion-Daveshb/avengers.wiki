@@ -4,6 +4,6 @@ Hola mundo
 
 
 ### Para mas información 
-## escríbame aqui
+[Escribame aqui](contact)
 
 
